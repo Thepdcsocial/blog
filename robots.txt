@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /terms-of-service.html
+Disallow: /privacy-policy.html
+
+Sitemap: https://thepdcsocial.com/sitemap.xml
